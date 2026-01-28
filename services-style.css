@@ -1,0 +1,162 @@
+/* Services Page Specific Styles */
+/* Import base styles but override layouts */
+
+/* Keep Navbar and Footer Same */
+.nav,
+.nav-container,
+.nav-logo,
+.nav-menu,
+.nav-link,
+.footer,
+.footer-content,
+.footer-column,
+.footer-bottom {
+  /* Inherit all navbar and footer styles from main stylesheet */
+}
+
+/* Hero Section - Centered Layout */
+.hero-section {
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  text-align: center;
+}
+
+.hero-image {
+  max-width: 600px;
+  margin-top: 40px;
+}
+
+/* Service Cards - 3 Column Grid */
+.services-cards-section {
+  display: block;
+  text-align: center;
+}
+
+.services-cards-left {
+  margin-bottom: 60px;
+}
+
+.services-cards-left h3 {
+  text-align: center;
+  font-size: 45px;
+}
+
+.services-grid {
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Process Section - Numbered Steps */
+.drive-section {
+  background: white;
+}
+
+.drive-points {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.drive-point {
+  background: #F8F9FA;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border-left: 5px solid #592EE0;
+}
+
+.drive-point h3 {
+  color: #592EE0;
+  font-size: 28px;
+}
+
+/* Results Section - Reversed Layout */
+.results-content {
+  grid-template-columns: 1fr 1fr;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+
+.results-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.results-text h3 {
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+.results-text p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #343A40;
+  text-align: justify;
+}
+
+/* Testimonials - Single Column */
+.testimonials-container {
+  display: block;
+}
+
+.testimonials-grid {
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 40px;
+}
+
+.testimonial-image {
+  max-width: 600px;
+  margin: 40px auto 0;
+}
+
+/* CTA Section - Different Background */
+.cta-section {
+  background: linear-gradient(135deg, #592EE0 0%, #4a25b8 100%);
+  color: white;
+}
+
+.cta-section h2,
+.cta-section p {
+  color: white;
+}
+
+.cta-section .btn-primary {
+  background: white;
+  color: #592EE0;
+}
+
+.cta-section .btn-primary:hover {
+  background: #f0f0f0;
+}
+
+/* Founder Section - Swapped Layout */
+.founder-content {
+  flex-direction: row-reverse;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .results-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}

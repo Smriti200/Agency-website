@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SEO First Step</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Sora:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact-form.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="image/logo.jpg" alt="Company Logo" />
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link active">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="contact-form-container">
+            <div class="contact-form-header">
+                <h1>Get in <span class="highlight">Touch</span></h1>
+                <p>Fill out the form below and our team will get back to you within 24 hours</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                </div>
+
+                <!-- Website URL -->
+                <div class="form-group">
+                    <label for="website">Website URL</label>
+                    <input type="url" id="website" name="website" placeholder="https://yourwebsite.com">
+                </div>
+
+                <!-- Looking For -->
+                <div class="form-group">
+                    <label for="service">Looking For *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="SEO">SEO</option>
+                        <option value="Complete Digital Marketing">Complete Digital Marketing</option>
+                        <option value="Training/Internship">Training/Internship</option>
+                        <option value="PPC">PPC</option>
+                        <option value="Social Media">Social Media</option>
+                        <option value="Web Design">Web Design</option>
+                        <option value="Link Building">Link Building</option>
+                        <option value="Content Writing">Content Writing</option>
+                    </select>
+                </div>
+
+                <!-- Business Challenges -->
+                <div class="form-group">
+                    <label for="challenges">What are your Business Challenges? *</label>
+                    <textarea id="challenges" name="challenges" rows="6" required
+                        placeholder="Tell us about your business challenges and goals..."></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit">
+                    <span>Submit</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Success Message -->
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">✓</div>
+                <h3>Thank You!</h3>
+                <p>Your message has been sent successfully. We'll get back to you soon!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info-section">
+        <div class="contact-info-container">
+            <div class="info-card">
+                <div class="info-icon">📧</div>
+                <h3>Email Us</h3>
+                <p>info@SeoFirstStep.in</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📞</div>
+                <h3>Call Us</h3>
+                <p>9289373456</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Visit Us</h3>
+                <p>Delhi Office: 23/893 ward no-8 mehrauli New Delhi</p>
+                <p>Lucknow Office: C-88 Vibhuti Khand Gomti Nagar</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="#">Building Projects</a></li>
+                    <li><a href="#">Learn More</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Navigation Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><a href="tel:+2348134419302">+234 813 441 9302</a></li>
+                    <li><a href="#">Request Demo</a></li>
+                    <li><a href="#">Feedback Form</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Join Our Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">Latest Updates</a></li>
+                    <li><a href="#">Upcoming Events</a></li>
+                    <li><a href="#">Partnership Opportunities</a></li>
+                    <li><a href="#">Lagos, Nigeria.</a></li>
+                    <li><a href="#">Get Started</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>CONTACT DETAILS</h4>
+                <p>Delhi Office- 23/893 ward no- 8 mehrauli New Delhi</p>
+                <p>Lucknow Office – C-88 Vibhuti Khand Gomti Nagar LUCKNOW Lucknow UP 226016 IN</p>
+                <p>9289373456</p>
+                <p>info@SeoFirstStep.in</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 SEOFirstStep. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="mobile-nav.js"></script>
+    <script src="contact-form.js"></script>
+</body>
+
+</html>
